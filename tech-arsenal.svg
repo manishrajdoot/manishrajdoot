@@ -1,0 +1,14 @@
+<svg width="1200" height="210" viewBox="0 0 1200 210" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#0d1117"/><stop offset="1" stop-color="#111827"/></linearGradient></defs>
+  <rect width="1200" height="210" rx="18" fill="url(#g)" stroke="#58a6ff" stroke-width="2"/>
+  <text x="38" y="48" fill="#58a6ff" font-family="monospace" font-size="18" letter-spacing="3">STRAWHAT CREW // TECH ARSENAL</text>
+  <g font-family="Arial,sans-serif" font-size="24" font-weight="700">
+    <rect x="38" y="78" width="170" height="58" rx="29" fill="#1f2937"/><text x="123" y="114" text-anchor="middle" fill="#f6c453">HTML / CSS</text>
+    <rect x="225" y="78" width="175" height="58" rx="29" fill="#1f2937"/><text x="312" y="114" text-anchor="middle" fill="#f6c453">JavaScript</text>
+    <rect x="417" y="78" width="130" height="58" rx="29" fill="#1f2937"/><text x="482" y="114" text-anchor="middle" fill="#f6c453">React</text>
+    <rect x="564" y="78" width="150" height="58" rx="29" fill="#1f2937"/><text x="639" y="114" text-anchor="middle" fill="#f6c453">Python</text>
+    <rect x="731" y="78" width="150" height="58" rx="29" fill="#1f2937"/><text x="806" y="114" text-anchor="middle" fill="#f6c453">TypeScript</text>
+    <rect x="898" y="78" width="130" height="58" rx="29" fill="#1f2937"/><text x="963" y="114" text-anchor="middle" fill="#f6c453">GitHub</text>
+  </g>
+  <text x="38" y="178" fill="#8b949e" font-family="monospace" font-size="17">STATUS: LEARNING • BUILDING • EXPLORING • REPEAT</text>
+</svg>

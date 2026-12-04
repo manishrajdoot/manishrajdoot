@@ -1,0 +1,11 @@
+<svg width="1200" height="190" viewBox="0 0 1200 190" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="190" rx="18" fill="#0d1117" stroke="#ffcf3f" stroke-width="2"/>
+  <text x="40" y="50" fill="#ffcf3f" font-family="monospace" font-size="20" letter-spacing="4">MONKEY D. LUFFY — INSPIRATION</text>
+  <text x="40" y="100" fill="#f0f6fc" font-family="Arial,sans-serif" font-weight="800" font-size="34">No captain sails without a crew.</text>
+  <text x="40" y="145" fill="#9da7b3" font-family="monospace" font-size="19">Dream big • Learn from every voyage • Keep moving forward</text>
+  <g transform="translate(1045 28)">
+    <circle cx="58" cy="58" r="58" fill="#f0c75e" opacity=".12" stroke="#ffcf3f" stroke-width="3"/>
+    <path d="M18 60 Q58 12 98 60 L112 82 Q58 58 4 82Z" fill="#f4d25c" stroke="#8c6a28" stroke-width="5"/>
+    <path d="M4 82 Q58 58 112 82" fill="none" stroke="#ef3d35" stroke-width="9"/>
+  </g>
+</svg>

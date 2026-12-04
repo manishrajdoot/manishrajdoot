@@ -1,0 +1,22 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#10243a"/></linearGradient>
+    <linearGradient id="sun" x1="0" x2="1"><stop stop-color="#ffcf3f"/><stop offset="1" stop-color="#ff6b35"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)" stroke="#58a6ff" stroke-width="2"/>
+  <circle cx="1035" cy="75" r="48" fill="url(#sun)" opacity=".95" filter="url(#glow)"/>
+  <path d="M0 245 Q150 205 300 245 T600 245 T900 245 T1200 245 V300 H0Z" fill="#0b2f4f"/>
+  <path d="M0 260 Q150 225 300 260 T600 260 T900 260 T1200 260" fill="none" stroke="#58a6ff" stroke-width="3" opacity=".8"/>
+  <text x="65" y="92" fill="#58a6ff" font-family="monospace" font-size="20" letter-spacing="5">GRAND LINE // PORT PROFILE</text>
+  <text x="65" y="172" fill="#ffffff" font-family="Arial,sans-serif" font-weight="900" font-size="68">MANISH RAJDOOT</text>
+  <text x="68" y="218" fill="#ffc83d" font-family="monospace" font-weight="700" font-size="23">FUTURE KING OF THE BUILDERS</text>
+  <g transform="translate(984 145)">
+    <ellipse cx="50" cy="85" rx="43" rx="43" fill="#e8bd70"/>
+    <circle cx="50" cy="46" r="40" fill="#d69a5b"/>
+    <path d="M4 52 Q50 5 96 52 L108 72 Q50 48 -8 72Z" fill="#f4d25c" stroke="#8c6a28" stroke-width="5"/>
+    <path d="M-8 72 Q50 48 108 72" fill="none" stroke="#ef3d35" stroke-width="8"/>
+    <circle cx="34" cy="50" r="5" fill="#101820"/><circle cx="66" cy="50" r="5" fill="#101820"/>
+    <path d="M38 68 Q50 78 62 68" fill="none" stroke="#101820" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>
