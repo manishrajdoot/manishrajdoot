@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./grand-line-hero.svg" alt="Cinematic animated night-sea voyage: Manish Rajdoot building his own Grand Line" width="100%" />
+<img src="./grand-line-hero.svg" alt="Cinematic animated night sea, sailing ship, and Manish Rajdoot's developer voyage" width="100%" />
 
 <br/>
 
@@ -9,7 +9,7 @@
 
 </div>
 
-<br/>
+<img src="./captains-dashboard.svg" alt="Animated Captain's Dashboard with terminal readout and momentum graph" width="100%" />
 
 ### THE CAPTAIN'S LOG
 
@@ -17,7 +17,7 @@ I'm **Manish Rajdoot**—a developer who likes turning ideas into real, useful t
 
 `CURRENT QUEST` &nbsp; Learn deeply · Build boldly · Keep moving forward
 
----
+<img src="./voyage-map.svg" alt="Animated map tracing the route between my projects" width="100%" />
 
 ### THE VOYAGE SO FAR
 
@@ -36,18 +36,7 @@ I'm **Manish Rajdoot**—a developer who likes turning ideas into real, useful t
 
 </div>
 
-### THE TOOLS ON DECK
-
-<div align="center">
-
-![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=for-the-badge&logo=javascript&logoColor=f7df1e)
-![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=for-the-badge&logo=typescript&logoColor=3178c6)
-![Python](https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=3776ab)
-![CSS](https://img.shields.io/badge/CSS-161b22?style=for-the-badge&logo=css3&logoColor=1572b6)
-![HTML](https://img.shields.io/badge/HTML-161b22?style=for-the-badge&logo=html5&logoColor=e34f26)
-![GitHub](https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=ffffff)
-
-</div>
+<img src="./tools-on-deck.svg" alt="Animated navigation instrument panel and technology toolkit" width="100%" />
 
 ### TREASURE MAP
 
@@ -58,11 +47,9 @@ I'm **Manish Rajdoot**—a developer who likes turning ideas into real, useful t
 
 </div>
 
----
+<img src="./voyage-outro.svg" alt="Animated cinematic sea horizon and voyage outro" width="100%" />
 
 <div align="center">
-
-**THE SEA IS WIDE. THE NEXT BUILD IS YOURS TO DISCOVER.**
 
 [GitHub](https://github.com/manishrajdoot) · [All repositories](https://github.com/manishrajdoot?tab=repositories)
 
