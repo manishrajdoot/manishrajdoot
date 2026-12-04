@@ -1,75 +1,69 @@
 <div align="center">
 
-<img src="./grand-line-hero.svg" alt="Manish Rajdoot - Future King of the Builders" width="100%" />
+<img src="./grand-line-hero.svg" alt="Cinematic animated night-sea voyage: Manish Rajdoot building his own Grand Line" width="100%" />
 
-<br/><br/>
+<br/>
 
-[![GitHub followers](https://img.shields.io/github/followers/manishrajdoot?style=for-the-badge&label=CREW&color=58A6FF&labelColor=0D1117)](https://github.com/manishrajdoot?tab=followers)
-[![Profile Views](https://komarev.com/ghpvc/?username=manishrajdoot&style=for-the-badge&color=F4D35E&label=VOYAGE+VISITORS&labelColor=0D1117)](https://github.com/manishrajdoot)
-
-</div>
-
-## ☠️ Captain's Log
-
-```text
-NAME       Manish Rajdoot
-ROLE       Developer • Learner • Builder
-MISSION    Turn ideas into useful products
-CREW MODE  Open to learning and collaboration
-STATUS     Sailing toward the next project
-```
-
-> **“When I set my course, I keep going—even through the hardest storm.”**
-
-Inspired by Luffy's courage, freedom and never-quit spirit.
-
-<img src="./grand-line-mission.svg" alt="Grand Line mission" width="100%" />
-
-## 🗺️ Voyage Chapters
-
-| Chapter | Mission | Technology |
-|---|---|---|
-| [Pareshaan](https://github.com/manishrajdoot/Pareshaan) | A daily-task PWA with alarms, reminders and offline support | JavaScript |
-| [smart-todo-pro](https://github.com/manishrajdoot/smart-todo-pro) | Modern productivity and task-management experience | JavaScript |
-| [manish-matrix-portfolio](https://github.com/manishrajdoot/manish-matrix-portfolio) | Matrix-inspired personal portfolio | TypeScript |
-| [code-archeologist](https://github.com/manishrajdoot/code-archeologist) | A web project focused on exploring code | JavaScript |
-| [TaskVibe](https://github.com/manishrajdoot/TaskVibe) | Neumorphic task manager with themes and PWA features | CSS |
-| [calcZestora](https://github.com/manishrajdoot/calcZestora) | Feature-rich calculator with PWA capabilities | JavaScript |
-
-<div align="center">
-
-[![Explore all repositories](https://img.shields.io/badge/SEE_ALL_REPOSITORIES-0D1117?style=for-the-badge&logo=github&logoColor=F4D35E)](https://github.com/manishrajdoot?tab=repositories)
+[![GitHub followers](https://img.shields.io/github/followers/manishrajdoot?style=flat-square&label=THE%20CREW&color=173b57&labelColor=0b1118)](https://github.com/manishrajdoot?tab=followers)
+[![Profile views](https://komarev.com/ghpvc/?username=manishrajdoot&style=flat-square&color=ef784b&label=VOYAGE%20VISITORS&labelColor=0b1118)](https://github.com/manishrajdoot)
 
 </div>
 
-<img src="./tech-arsenal.svg" alt="Developer technology arsenal" width="100%" />
+<br/>
 
-## 🏴‍☠️ GitHub Treasure Map
+### THE CAPTAIN'S LOG
+
+I'm **Manish Rajdoot**—a developer who likes turning ideas into real, useful things. Inspired by Luffy's fearless optimism and loyalty to the crew; sailing my own course, one project at a time.
+
+`CURRENT QUEST` &nbsp; Learn deeply · Build boldly · Keep moving forward
+
+---
+
+### THE VOYAGE SO FAR
+
+| PROJECT | THE MISSION | STACK |
+|:--|:--|:--|
+| [Pareshaan ↗](https://github.com/manishrajdoot/Pareshaan) | Daily tasks, alarms and reminders in an offline-ready PWA | JavaScript |
+| [Smart Todo Pro ↗](https://github.com/manishrajdoot/smart-todo-pro) | A focused task-management project | JavaScript |
+| [Matrix Portfolio ↗](https://github.com/manishrajdoot/manish-matrix-portfolio) | A portfolio with a Matrix-inspired look | TypeScript |
+| [Code Archeologist ↗](https://github.com/manishrajdoot/code-archeologist) | Experiments in exploring and understanding code | JavaScript |
+| [TaskVibe ↗](https://github.com/manishrajdoot/TaskVibe) | Neumorphic task manager with themes and PWA features | CSS |
+| [CalcZestora ↗](https://github.com/manishrajdoot/calcZestora) | A feature-rich calculator with offline support | JavaScript |
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=manishrajdoot&show_icons=true&hide_border=true&rank_icon=github&title_color=F4D35E&icon_color=58A6FF&text_color=C9D1D9&bg_color=0D1117&ring_color=F4D35E" />
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=manishrajdoot&hide_border=true&background=0D1117&ring=F4D35E&fire=58A6FF&currStreakLabel=F4D35E&sideLabels=C9D1D9&dates=8B949E" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manishrajdoot&layout=compact&hide_border=true&title_color=F4D35E&text_color=C9D1D9&bg_color=0D1117" />
+[**EXPLORE THE WHOLE FLEET →**](https://github.com/manishrajdoot?tab=repositories)
 
 </div>
 
-## ⚓ Current Course
-
-```text
-[■■■■■■□□□□] Learning       60%
-[■■■■□□□□□□] Building       40%
-[■■■■■■■■■■] Determination 100%
-[■■■■■■■■■■] Curiosity     100%
-```
-
-## 📡 Join the Crew
+### THE TOOLS ON DECK
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GITHUB-manishrajdoot-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF)](https://github.com/manishrajdoot)
+![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=for-the-badge&logo=javascript&logoColor=f7df1e)
+![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=for-the-badge&logo=typescript&logoColor=3178c6)
+![Python](https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=3776ab)
+![CSS](https://img.shields.io/badge/CSS-161b22?style=for-the-badge&logo=css3&logoColor=1572b6)
+![HTML](https://img.shields.io/badge/HTML-161b22?style=for-the-badge&logo=html5&logoColor=e34f26)
+![GitHub](https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=ffffff)
 
-**The next island is waiting. Keep building.** 🏴‍☠️
+</div>
+
+### TREASURE MAP
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=manishrajdoot&show_icons=true&hide_border=true&title_color=ffc878&icon_color=ff7849&text_color=c4d2df&bg_color=0d1117" alt="GitHub profile statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manishrajdoot&layout=compact&hide_border=true&title_color=ffc878&text_color=c4d2df&bg_color=0d1117" alt="Most used languages" />
+
+</div>
+
+---
+
+<div align="center">
+
+**THE SEA IS WIDE. THE NEXT BUILD IS YOURS TO DISCOVER.**
+
+[GitHub](https://github.com/manishrajdoot) · [All repositories](https://github.com/manishrajdoot?tab=repositories)
 
 </div>
