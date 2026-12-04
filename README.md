@@ -9,7 +9,7 @@
 
 </div>
 
-<img src="./captains-dashboard.svg" alt="Animated Captain's Dashboard with terminal readout and momentum graph" width="100%" />
+<img src="./captains-dashboard.svg" alt="Animated captain dashboard" width="100%" />
 
 ### THE CAPTAIN'S LOG
 
@@ -17,7 +17,7 @@ I'm **Manish Rajdoot**—a developer who likes turning ideas into real, useful t
 
 `CURRENT QUEST` &nbsp; Learn deeply · Build boldly · Keep moving forward
 
-<img src="./voyage-map.svg" alt="Animated map tracing the route between my projects" width="100%" />
+<img src="./voyage-map.svg" alt="Animated map tracing the route between projects" width="100%" />
 
 ### THE VOYAGE SO FAR
 
@@ -36,7 +36,7 @@ I'm **Manish Rajdoot**—a developer who likes turning ideas into real, useful t
 
 </div>
 
-<img src="./tools-on-deck.svg" alt="Animated navigation instrument panel and technology toolkit" width="100%" />
+<img src="./tools-on-deck.svg" alt="Animated navigation deck and technology toolkit" width="100%" />
 
 ### TREASURE MAP
 
@@ -47,7 +47,7 @@ I'm **Manish Rajdoot**—a developer who likes turning ideas into real, useful t
 
 </div>
 
-<img src="./voyage-outro.svg" alt="Animated cinematic sea horizon and voyage outro" width="100%" />
+<img src="./voyage-outro.svg" alt="Animated cinematic sea horizon" width="100%" />
 
 <div align="center">
 
