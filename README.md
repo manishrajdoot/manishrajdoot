@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./cinema-directors-cut.svg" alt="Manish Rajdoot — a cinematic developer voyage" width="100%" />
+<img src="./profile-v2-opening.svg" alt="Manish Rajdoot — Version 2.0 cinematic creative studio with animated code editor" width="100%" />
 
 [![The crew](https://img.shields.io/github/followers/manishrajdoot?style=flat-square&label=THE%20CREW&color=173b57&labelColor=090d16)](https://github.com/manishrajdoot?tab=followers)
 [![Repositories](https://img.shields.io/badge/ENTER-THE%20FLEET-c98659?style=flat-square&labelColor=090d16)](https://github.com/manishrajdoot?tab=repositories)
