@@ -2,8 +2,6 @@
 
 <img src="./cinema-directors-cut.svg" alt="Manish Rajdoot — a cinematic developer voyage" width="100%" />
 
-<img src="./cozy-coding-titlecard.svg" alt="A warmly lit code editor beneath a cinematic horizon" width="100%" />
-
 [![The crew](https://img.shields.io/github/followers/manishrajdoot?style=flat-square&label=THE%20CREW&color=173b57&labelColor=090d16)](https://github.com/manishrajdoot?tab=followers)
 [![Repositories](https://img.shields.io/badge/ENTER-THE%20FLEET-c98659?style=flat-square&labelColor=090d16)](https://github.com/manishrajdoot?tab=repositories)
 [![Profile views](https://komarev.com/ghpvc/?username=manishrajdoot&style=flat-square&color=ecc48d&label=VOYAGE%20VISITORS&labelColor=090d16)](https://github.com/manishrajdoot)
@@ -17,78 +15,74 @@
 
 <div align="center">
 
-### 01 / THE SPARK
+### ✦ 01 / THE SPARK
 
-*Every good build begins as a small signal in a quiet room.*
+*An idea is the opening shot; the work gives it a world.*
 
 </div>
 
 ## 🎞️ Manish Rajdoot · Developer, maker, lifelong learner
 
-I like the moment an idea stops being abstract. A sketch gains structure, a line of code becomes an interaction, and a useful thought turns into something another person can use.
+<table>
+<tr><td>
 
-My work moves between **web experiences, practical tools, creative interfaces, and data projects**. I care about the details that make software feel clear and considered: a readable flow, a responsive layout, a thoughtful edge case, a finish that feels intentional.
+I turn sketches and questions into **web experiences, practical tools, creative interfaces, and data projects**. I’m drawn to the craft behind a good product: a clear path through the interface, thoughtful behavior on different screens, and details that make the result feel finished.
 
-> **North star:** make technology useful, human, and a little more alive.
+</td></tr>
+<tr><td>
+
+**CREATIVE COMPASS**　·　Useful by design　/　Human in the details　/　Curious by nature
+
+</td></tr>
+</table>
 
 <img src="./cinema-storyboard.svg" alt="A storyboard of ideas becoming designed, working experiences" width="100%" />
 
-### The first frame
+### Scene note
 
-Curiosity supplies the question. Craft shapes the answer. I learn by making, inspecting what I made, and carrying each useful lesson into the next build.
+A project earns its place when it solves a real need and feels considered in use.
 
 ---
 
 <div align="center">
 
-### 02 / THE PASSAGE
+### ✦ 02 / THE PASSAGE
 
-*The route appears one decision at a time.*
+*Good direction comes from knowing what deserves attention.*
 
 </div>
 
-## 🌊 From blank canvas to working release
+## 🌊 From question to release
 
-A project is a sequence of choices: discover what matters, make the path understandable, build the smallest useful version, then refine it until the experience holds together.
-
-<img src="./cinema-voyage.svg" alt="A softly animated map marking a route through a creative voyage" width="100%" />
+I start by finding the need beneath the request, then shape a small, understandable path toward a useful result. The aim is software that feels coherent from its first interaction to its last detail.
 
 <img src="./grand-line-3d.svg" alt="Layered 3D-inspired islands and ocean with an animated sailing ship" width="100%" />
 
-### A maker’s sequence
+### The production board
 
-```text
-NOTICE → FRAME → SHAPE → BUILD → REFINE → RELEASE → LEARN
-```
-
-| MOMENT | WHAT I KEEP IN VIEW |
+| FRAME | INTENTION |
 |:--|:--|
-| **Notice** | Find the real need beneath the first request. |
-| **Frame** | Give the problem a useful boundary and direction. |
-| **Shape** | Make the experience understandable before adding complexity. |
-| **Build** | Turn the chosen path into working software. |
-| **Refine** | Follow the details until the whole feels coherent. |
-| **Release** | Put the result where it can be used and improved. |
-
-<img src="./cinema-workbench.svg" alt="The creative workbench: discover, design, build, polish, and ship" width="100%" />
+| **Observe** | Identify the part of the problem that matters most. |
+| **Compose** | Choose a simple structure people can understand. |
+| **Implement** | Turn the experience into dependable, working software. |
+| **Polish** | Improve clarity, responsive behavior, and the small interactions. |
+| **Release** | Share the result and learn from how it is used. |
 
 ---
 
 <div align="center">
 
-### 03 / THE BUILDS
+### ✦ 03 / THE BUILDS
 
-*Different questions call for different little worlds.*
+*Ten experiments, each with its own purpose.*
 
 </div>
 
 ## 🏝️ Selected work
 
-These projects explore daily routines, creative expression, practical calculations, portfolio storytelling, and data analysis.
-
 <img src="./cinema-project-bounties.svg" alt="A cinematic atlas of projects and the ideas behind them" width="100%" />
 
-| PROJECT | THE IDEA | MADE WITH |
+| PROJECT | MISSION CARD | BUILD MATERIAL |
 |:--|:--|:--|
 | [Pareshaan](https://github.com/manishrajdoot/Pareshaan) | A mobile-first PWA for tasks, alarms, and reminders, designed to remain useful with an unreliable connection. | JavaScript · PWA · Offline-first |
 | [TaskVibe](https://github.com/manishrajdoot/TaskVibe) | A calm, neumorphic task manager with themes, scheduling, and focused interactions. | HTML · CSS · JavaScript · PWA |
@@ -103,43 +97,41 @@ These projects explore daily routines, creative expression, practical calculatio
 
 <div align="center">
 
-[**Browse the full repository collection →**](https://github.com/manishrajdoot?tab=repositories)
+[**OPEN THE REPOSITORY ARCHIVE →**](https://github.com/manishrajdoot?tab=repositories)
 
 </div>
-
-<img src="./ui-06-grand-line.svg" alt="An animated route linking tools, projects, and new destinations" width="100%" />
 
 ---
 
 <div align="center">
 
-### 04 / THE STUDIO
+### ✦ 04 / THE STUDIO
 
-*Tools are instruments; judgment sets the tempo.*
+*The toolkit is practical; the choices make it personal.*
 
 </div>
 
-## 🛠️ Languages, tools & practice
+## 🛠️ Languages & working tools
 
 <img src="./tech-arsenal.svg" alt="A visual display of Manish's development technology toolkit" width="100%" />
 
-**Languages & web**  
-`JavaScript`　·　`TypeScript`　·　`Python`　·　`HTML`　·　`CSS`
-
-**Data & workflow**  
-`SQL`　·　`Jupyter Notebook`　·　`GitHub`
-
-| STUDIO NOTE | HOW IT SHOWS UP |
+| CODE & INTERFACES | DATA & WORKFLOW |
 |:--|:--|
-| **Visual rhythm** | Clear hierarchy, responsive layouts, accessible interaction, and motion with a reason. |
-| **Readable systems** | Small functions, understandable structure, and predictable state. |
-| **Useful analysis** | Start with the question, then clean, inspect, and explain the data. |
-| **Careful delivery** | Keep the important paths dependable and the documentation helpful. |
-| **Practice** | Finish a build, notice what changed, and let that knowledge improve the next one. |
+| JavaScript · TypeScript · Python | SQL · Jupyter Notebook |
+| HTML · CSS · Responsive UI · PWA | GitHub · Git |
+
+### Craft notes
+
+<table>
+<tr><td><strong>Interface direction</strong></td><td>Clear hierarchy, responsive layouts, accessible interaction, motion with a reason.</td></tr>
+<tr><td><strong>Code structure</strong></td><td>Readable functions, understandable organization, predictable state.</td></tr>
+<tr><td><strong>Data practice</strong></td><td>Start with a useful question; clean, inspect, and explain the result.</td></tr>
+<tr><td><strong>Delivery</strong></td><td>Keep important paths dependable and documentation helpful.</td></tr>
+</table>
 
 <img src="./developer-constellation.svg" alt="A constellation connecting curiosity, making, release, and learning" width="100%" />
 
-### Current signal
+### Live telemetry
 
 <div align="center">
 
@@ -148,42 +140,32 @@ These projects explore daily routines, creative expression, practical calculatio
 
 </div>
 
-<img src="./ui-09-story-arc.svg" alt="An animated arc tracing the evolution of a developer story" width="100%" />
-
 ---
 
 <div align="center">
 
-### 05 / THE HORIZON
+### ✦ 05 / THE HORIZON
 
-*The next scene is unwritten, which is the interesting part.*
+*The next frame is open.*
 
 </div>
 
-## 🌅 What I’m reaching toward
+## 🌅 In development
 
-The next stretch of the voyage is about deeper full-stack work, stronger system design, more dependable testing, and motion that serves the experience. I’m also working toward clearer explanations, better listening, and thoughtful collaboration.
+I’m reaching toward deeper full-stack work, stronger system design, more dependable testing, and motion that supports the experience. Along the way: better explanations, closer listening, and collaboration with people who care about craft.
 
-**On the slate**
-
-- Create richer web applications with dependable foundations.
-- Strengthen architecture, testing habits, and project documentation.
-- Use data to ask better product questions.
-- Make interfaces feel quick, legible, and welcoming.
-- Build useful ideas with people who care about the details.
-
-### The channel is open
-
-Have a thoughtful idea or a problem worth untangling? [Find me on GitHub](https://github.com/manishrajdoot).
+<table>
+<tr><td><strong>Next scenes</strong></td><td>Richer web applications · stronger architecture · useful tests · clearer documentation</td></tr>
+<tr><td><strong>Creative direction</strong></td><td>Data-informed product choices · fast, legible interfaces · thoughtful motion</td></tr>
+<tr><td><strong>Open invitation</strong></td><td>Have a useful idea to explore? <a href="https://github.com/manishrajdoot">Find me on GitHub</a>.</td></tr>
+</table>
 
 <div align="center">
 
-[![Open the GitHub channel](https://img.shields.io/badge/OPEN-THE%20CHANNEL-c98659?style=for-the-badge&labelColor=090d16&logo=github&logoColor=fff)](https://github.com/manishrajdoot)
+[![Start a conversation](https://img.shields.io/badge/START-A%20CONVERSATION-c98659?style=for-the-badge&labelColor=090d16&logo=github&logoColor=fff)](https://github.com/manishrajdoot)
 
-**STAY CURIOUS · MAKE WITH CARE · KEEP MOVING**
+**CURIOUS EYES · CAREFUL CRAFT · FORWARD MOTION**
 
 </div>
 
 <img src="./cinema-finale.svg" alt="A warm cinematic finale as a small ship heads toward sunrise" width="100%" />
-
-<img src="./grand-line-hero.svg" alt="An animated night voyage toward the next creative horizon" width="100%" />
