@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="560" viewBox="0 0 1400 560" role="img" aria-labelledby="title desc">
+<title id="title">Manish Rajdoot — Developer Profile, Version 2.0</title>
+<desc id="desc">A cinematic developer studio at blue hour: warm editor window, layered horizon, floating interface panels, and subtle animated cursor and light.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#080d18"/><stop offset=".62" stop-color="#1c3041"/><stop offset="1" stop-color="#9b6658"/></linearGradient>
+ <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#182431"/><stop offset="1" stop-color="#0b141e"/></linearGradient>
+ <linearGradient id="amber" x2="1" y2="1"><stop stop-color="#ffe3a8"/><stop offset="1" stop-color="#db8666"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#ffc984" stop-opacity=".58"/><stop offset="1" stop-color="#ffc984" stop-opacity="0"/></radialGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="28"/></filter>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grain" width="96" height="96" patternUnits="userSpaceOnUse"><circle cx="9" cy="19" r="1" fill="#f8e7c9" opacity=".35"/><circle cx="67" cy="58" r=".8" fill="#a9d7d0" opacity=".32"/></pattern>
+</defs>
+<rect width="1400" height="560" rx="30" fill="url(#sky)"/>
+<rect width="1400" height="370" rx="30" fill="url(#grain)"/>
+<ellipse cx="1110" cy="215" rx="290" ry="190" fill="url(#halo)" filter="url(#blur)"/>
+<circle cx="1110" cy="213" r="72" fill="#ffe4ad" opacity=".91" filter="url(#glow)"><animate attributeName="opacity" values=".82;1;.82" dur="7s" repeatCount="indefinite"/></circle>
+<path d="M0 367 Q170 322 350 365T720 354T1080 362T1400 339V560H0Z" fill="#142a38"/>
+<path d="M0 416 Q205 378 410 419T820 406T1220 415T1400 398V560H0Z" fill="#091823"/>
+<g fill="none" stroke="#e6bd88" stroke-opacity=".33" stroke-width="2"><path d="M0 470 Q180 451 360 470T720 469T1080 471T1440 468"><animateTransform attributeName="transform" type="translate" values="0 0;-80 0;0 0" dur="13s" repeatCount="indefinite"/></path><path d="M0 520 Q170 505 340 520T680 520T1020 520T1360 519"><animateTransform attributeName="transform" type="translate" values="0 0;65 0;0 0" dur="16s" repeatCount="indefinite"/></path></g>
+<!-- Floating editor: front plane -->
+<g transform="translate(82 70)">
+ <path d="M12 25 650 0l32 294-640 28Z" fill="#03080e" opacity=".42"/>
+ <g transform="skewY(-2.2)">
+  <rect x="0" y="0" width="650" height="292" rx="20" fill="url(#panel)" stroke="#e8c58e" stroke-opacity=".7" stroke-width="2"/>
+  <path d="M0 48h650" stroke="#e8c58e" stroke-opacity=".26"/>
+  <circle cx="27" cy="24" r="5" fill="#db806b"/><circle cx="47" cy="24" r="5" fill="#e8c58e"/><circle cx="67" cy="24" r="5" fill="#8cc4b7"/>
+  <text x="94" y="29" fill="#a9c9c0" font-family="monospace" font-size="12" letter-spacing="2">MANISH / CREATIVE STUDIO</text>
+  <text x="38" y="99" fill="#dd9676" font-family="monospace" font-size="18">const</text><text x="105" y="99" fill="#f2d49d" font-family="monospace" font-size="18"> idea</text><text x="169" y="99" fill="#d5e5df" font-family="monospace" font-size="18"> = build({</text>
+  <text x="69" y="141" fill="#8cc4b7" font-family="monospace" font-size="16">purpose:</text><text x="162" y="141" fill="#ecd29e" font-family="monospace" font-size="16"> "useful",</text>
+  <text x="69" y="179" fill="#8cc4b7" font-family="monospace" font-size="16">feeling:</text><text x="157" y="179" fill="#ecd29e" font-family="monospace" font-size="16"> "human",</text>
+  <text x="69" y="217" fill="#8cc4b7" font-family="monospace" font-size="16">finish:</text><text x="141" y="217" fill="#ecd29e" font-family="monospace" font-size="16"> "considered"</text>
+  <text x="37" y="259" fill="#d5e5df" font-family="monospace" font-size="18">});</text><rect x="77" y="243" width="9" height="22" rx="2" fill="#ffe1a4"><animate attributeName="opacity" values="1;0;1" dur="1.15s" repeatCount="indefinite"/></rect>
+ </g>
+</g>
+<!-- Title plane -->
+<text x="792" y="125" fill="#a7d5cc" font-family="monospace" font-size="13" letter-spacing="5">PROFILE CUT / VERSION 02.00</text>
+<text x="786" y="222" fill="#fff4df" font-family="Georgia,serif" font-size="66" font-weight="700" letter-spacing="-2">MANISH</text>
+<text x="790" y="282" fill="url(#amber)" font-family="Georgia,serif" font-size="57" font-style="italic">Rajdoot</text>
+<path d="M794 309h138" stroke="#d98868" stroke-width="4"/>
+<text x="794" y="353" fill="#e0e7df" font-family="Arial,sans-serif" font-size="19" letter-spacing="1">DEVELOPER · MAKER · LIFELONG LEARNER</text>
+<text x="794" y="389" fill="#b9c9c7" font-family="Arial,sans-serif" font-size="16">Thoughtful tools. Distinct little worlds.</text>
+<g transform="translate(795 433)">
+ <rect width="145" height="35" rx="17" fill="#0c1922" stroke="#91c6b8" stroke-opacity=".6"/>
+ <circle cx="17" cy="17" r="4" fill="#91c6b8"><animate attributeName="opacity" values=".35;1;.35" dur="2.4s" repeatCount="indefinite"/></circle>
+ <text x="31" y="22" fill="#d8e5dc" font-family="monospace" font-size="11" letter-spacing="1.2">BUILD MODE: ON</text>
+</g>
+<text x="1275" y="520" text-anchor="end" fill="#9aabb4" font-family="monospace" font-size="11" letter-spacing="2">A SMALL IDEA CAN TRAVEL FAR</text>
+<rect x="1" y="1" width="1398" height="558" rx="29" fill="none" stroke="#fff4df" stroke-opacity=".24" stroke-width="2"/>
+</svg>
