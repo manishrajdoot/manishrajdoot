@@ -1,170 +1,189 @@
 <div align="center">
 
-<img src="./cinema-directors-cut.svg" alt="Manish Rajdoot: cinematic developer odyssey — directed in motion" width="100%" />
+<img src="./cinema-directors-cut.svg" alt="Manish Rajdoot — a cinematic developer voyage" width="100%" />
 
-<img src="./cozy-coding-titlecard.svg" alt="A cozy, cinematic coding desk with a glowing editor and warm horizon" width="100%" />
+<img src="./cozy-coding-titlecard.svg" alt="A warmly lit code editor beneath a cinematic horizon" width="100%" />
 
 [![The crew](https://img.shields.io/github/followers/manishrajdoot?style=flat-square&label=THE%20CREW&color=173b57&labelColor=090d16)](https://github.com/manishrajdoot?tab=followers)
 [![Repositories](https://img.shields.io/badge/ENTER-THE%20FLEET-c98659?style=flat-square&labelColor=090d16)](https://github.com/manishrajdoot?tab=repositories)
 [![Profile views](https://komarev.com/ghpvc/?username=manishrajdoot&style=flat-square&color=ecc48d&label=VOYAGE%20VISITORS&labelColor=090d16)](https://github.com/manishrajdoot)
 
-[CHAPTER I](#-chapter-i--the-creative-spark) · [CHAPTER II](#-chapter-ii--the-voyage) · [CHAPTER III](#-chapter-iii--the-fleet) · [CHAPTER IV](#-chapter-iv--the-workbench) · [CHAPTER V](#-chapter-v--the-world-ahead)
+**A developer’s reel in five acts**  
+[01 · Spark](#-01--the-spark)　/　[02 · Passage](#-02--the-passage)　/　[03 · Builds](#-03--the-builds)　/　[04 · Studio](#-04--the-studio)　/　[05 · Horizon](#-05--the-horizon)
 
 </div>
 
 ---
 
-<sub>✦ ACT I · THE IDEA TAKES SHAPE</sub>\n\n## 🎞️ CHAPTER I — THE CREATIVE SPARK
+<div align="center">
 
-> *Somewhere between an empty editor and a restless idea, a new world begins.*
+### 01 / THE SPARK
 
-I'm **Manish Rajdoot** — a developer, maker and lifelong learner creating thoughtful experiences at the intersection of code, design and real human needs.
+*Every good build begins as a small signal in a quiet room.*
 
-My work is guided by one simple belief: **technology should feel useful, human and alive.** I enjoy turning vague possibilities into polished interfaces, practical tools and stories that people can actually use.
+</div>
 
-**My compass**
+## 🎞️ Manish Rajdoot · Developer, maker, lifelong learner
 
-| CURIOSITY | CRAFT | COURAGE | CONNECTION |
-|:--:|:--:|:--:|:--:|
-| Ask why | Sweat the details | Ship the imperfect first step | Build for people |
+I like the moment an idea stops being abstract. A sketch gains structure, a line of code becomes an interaction, and a useful thought turns into something another person can use.
 
-<img src="./cinema-storyboard.svg" alt="Storyboards of the idea, build and lesson behind Manish's work" width="100%" />
+My work moves between **web experiences, practical tools, creative interfaces, and data projects**. I care about the details that make software feel clear and considered: a readable flow, a responsive layout, a thoughtful edge case, a finish that feels intentional.
 
-### The Origin Scene
+> **North star:** make technology useful, human, and a little more alive.
 
-Every project starts quietly: a question, a sketch, an uncomfortable limitation or a useful problem worth solving. The first frame may be messy. The second adds structure. The next one begins to move.
+<img src="./cinema-storyboard.svg" alt="A storyboard of ideas becoming designed, working experiences" width="100%" />
 
-I am drawn to that moment — where logic becomes design, design becomes interaction and a collection of files becomes an experience.
+### The first frame
+
+Curiosity supplies the question. Craft shapes the answer. I learn by making, inspecting what I made, and carrying each useful lesson into the next build.
 
 ---
 
-<sub>✦ ACT II · OUT BEYOND THE KNOWN MAP</sub>\n\n## 🌊 CHAPTER II — THE VOYAGE
+<div align="center">
 
-> *The map is not the treasure. The map is where the learning becomes visible.*
+### 02 / THE PASSAGE
 
-Building is a journey through unfamiliar territory. Some islands reward exploration. Others force a reset. Every stop leaves behind a better instinct.
+*The route appears one decision at a time.*
 
-<img src="./cinema-voyage.svg" alt="Animated map tracing the route between project islands" width="100%" />\n\n<img src="./grand-line-3d.svg" alt="Layered animated 3D-inspired island, ocean and sailing ship" width="100%" />
+</div>
 
-### Captain's Runtime
+## 🌊 From blank canvas to working release
+
+A project is a sequence of choices: discover what matters, make the path understandable, build the smallest useful version, then refine it until the experience holds together.
+
+<img src="./cinema-voyage.svg" alt="A softly animated map marking a route through a creative voyage" width="100%" />
+
+<img src="./grand-line-3d.svg" alt="Layered 3D-inspired islands and ocean with an animated sailing ship" width="100%" />
+
+### A maker’s sequence
 
 ```text
-DISCOVER  ──►  UNDERSTAND  ──►  DESIGN  ──►  BUILD  ──►  POLISH  ──►  SHIP  ──►  LISTEN  ──►  EVOLVE
+NOTICE → FRAME → SHAPE → BUILD → REFINE → RELEASE → LEARN
 ```
 
-| THE SIGNAL | THE MEANING |
+| MOMENT | WHAT I KEEP IN VIEW |
 |:--|:--|
-| **Question** | Why should this exist? Who should it help? |
-| **Direction** | Choose the smallest clear route to a useful result. |
-| **Iteration** | Make, inspect, improve — without pretending the first draft is final. |
-| **Feedback** | Let real use rewrite the assumptions. |
-| **Momentum** | Keep sailing; one release makes the next one wiser. |
+| **Notice** | Find the real need beneath the first request. |
+| **Frame** | Give the problem a useful boundary and direction. |
+| **Shape** | Make the experience understandable before adding complexity. |
+| **Build** | Turn the chosen path into working software. |
+| **Refine** | Follow the details until the whole feels coherent. |
+| **Release** | Put the result where it can be used and improved. |
 
-<img src="./cinema-workbench.svg" alt="Animated cinematic workbench showing discover, design, build and ship stages" width="100%" />
+<img src="./cinema-workbench.svg" alt="The creative workbench: discover, design, build, polish, and ship" width="100%" />
 
 ---
 
-<sub>✦ ACT III · WORLDS BUILT, LESSONS KEPT</sub>\n\n## 🏝️ CHAPTER III — THE FLEET
+<div align="center">
 
-> *Each island has a name, a purpose and a lesson carried back to the next voyage.*
+### 03 / THE BUILDS
 
-<img src="./cinema-project-bounties.svg" alt="Cinematic project fleet with detailed project cards and voyage routes" width="100%" />
+*Different questions call for different little worlds.*
 
-### Featured builds
+</div>
 
-| PROJECT | MISSION | CRAFT |
+## 🏝️ Selected work
+
+These projects explore daily routines, creative expression, practical calculations, portfolio storytelling, and data analysis.
+
+<img src="./cinema-project-bounties.svg" alt="A cinematic atlas of projects and the ideas behind them" width="100%" />
+
+| PROJECT | THE IDEA | MADE WITH |
 |:--|:--|:--|
-| [Pareshaan](https://github.com/manishrajdoot/Pareshaan) | A mobile-first PWA for tasks, alarms and reminders that still works with an unreliable connection. | JavaScript · PWA · Offline-first |
-| [TaskVibe](https://github.com/manishrajdoot/TaskVibe) | A calm, neumorphic task manager with themes, scheduling and focused interactions. | HTML · CSS · JavaScript · PWA |
-| [TextCraft](https://github.com/manishrajdoot/TextCraft) | An expressive text tool for typography, color, image exports and creative experimentation. | HTML · CSS · JavaScript |
-| [CalcZestora](https://github.com/manishrajdoot/calcZestora) | A polished calculator that combines practical controls, sound and offline convenience. | JavaScript · PWA |
-| [Smart Todo Pro](https://github.com/manishrajdoot/smart-todo-pro) | A task-management experiment exploring better organization and daily flow. | JavaScript |
-| [Matrix Portfolio](https://github.com/manishrajdoot/manish-matrix-portfolio) | A cinematic Matrix-inspired personal portfolio. | TypeScript |
-| [Code Archeologist](https://github.com/manishrajdoot/code-archeologist) | A playground for code exploration and development experiments. | JavaScript |
-| [Retail Data Analysis](https://github.com/manishrajdoot/Retail_Data_Analysis-and_SQL_Integration) | Retail data cleaning, analysis and SQL Server integration. | Jupyter Notebook · SQL |
-| [DigiCalc](https://github.com/manishrajdoot/DigiCalc) | A straightforward digital calculator focused on clean interaction. | Python |
-| [Portfolio](https://github.com/manishrajdoot/manish_portfolio-github.io) | A comprehensive personal showcase of skills and projects. | HTML · CSS |
+| [Pareshaan](https://github.com/manishrajdoot/Pareshaan) | A mobile-first PWA for tasks, alarms, and reminders, designed to remain useful with an unreliable connection. | JavaScript · PWA · Offline-first |
+| [TaskVibe](https://github.com/manishrajdoot/TaskVibe) | A calm, neumorphic task manager with themes, scheduling, and focused interactions. | HTML · CSS · JavaScript · PWA |
+| [TextCraft](https://github.com/manishrajdoot/TextCraft) | A playful text studio for typography, color, image exports, and creative experiments. | HTML · CSS · JavaScript |
+| [CalcZestora](https://github.com/manishrajdoot/calcZestora) | A polished calculator pairing practical controls with sound and offline convenience. | JavaScript · PWA |
+| [Smart Todo Pro](https://github.com/manishrajdoot/smart-todo-pro) | A task-management experiment in better organization and daily flow. | JavaScript |
+| [Matrix Portfolio](https://github.com/manishrajdoot/manish-matrix-portfolio) | A cinematic, Matrix-inspired personal portfolio. | TypeScript |
+| [Code Archeologist](https://github.com/manishrajdoot/code-archeologist) | A playground for exploring code and development experiments. | JavaScript |
+| [Retail Data Analysis](https://github.com/manishrajdoot/Retail_Data_Analysis-and_SQL_Integration) | Retail data cleaning, analysis, and SQL Server integration. | Jupyter Notebook · SQL |
+| [DigiCalc](https://github.com/manishrajdoot/DigiCalc) | A straightforward digital calculator centered on clean interaction. | Python |
+| [Portfolio](https://github.com/manishrajdoot/manish_portfolio-github.io) | A personal showcase of skills and projects. | HTML · CSS |
 
 <div align="center">
 
-[**VIEW THE COMPLETE FLEET →**](https://github.com/manishrajdoot?tab=repositories)
+[**Browse the full repository collection →**](https://github.com/manishrajdoot?tab=repositories)
 
 </div>
 
-### Fleet journal
-
-```text
-PARESHAAN       ── daily flow, reminders, offline trust
-TASKVIBE        ── visual calm, task rhythm, PWA usefulness
-TEXTCRAFT       ── typography, creative control, export
-CALCZESTORA     ── practical interface, polish, responsive behavior
-MATRIX PORTFOLIO ─ personal storytelling, atmosphere, motion
-DATA ANALYSIS   ── extraction, cleaning, metrics, SQL integration
-```
-
-<img src="./ui-06-grand-line.svg" alt="Grand Line route of tools and projects" width="100%" />
+<img src="./ui-06-grand-line.svg" alt="An animated route linking tools, projects, and new destinations" width="100%" />
 
 ---
 
-<sub>✦ ACT IV · TOOLS, TASTE & TECHNIQUE</sub>\n\n## 🛠️ CHAPTER IV — THE WORKBENCH
+<div align="center">
 
-> *A creator's power is not in the tools alone. It is in knowing when to use the right one simply.*
+### 04 / THE STUDIO
 
-<img src="./tech-arsenal.svg" alt="Manish's technology arsenal" width="100%" />
+*Tools are instruments; judgment sets the tempo.*
 
-### Core deck
+</div>
 
-`JavaScript` · `TypeScript` · `Python` · `HTML` · `CSS` · `SQL` · `Jupyter Notebook` · `GitHub`
+## 🛠️ Languages, tools & practice
 
-### Development instincts
+<img src="./tech-arsenal.svg" alt="A visual display of Manish's development technology toolkit" width="100%" />
 
-| DISCIPLINE | PRACTICE |
+**Languages & web**  
+`JavaScript`　·　`TypeScript`　·　`Python`　·　`HTML`　·　`CSS`
+
+**Data & workflow**  
+`SQL`　·　`Jupyter Notebook`　·　`GitHub`
+
+| STUDIO NOTE | HOW IT SHOWS UP |
 |:--|:--|
-| **Interfaces** | Clear hierarchy, useful motion, responsive behavior and accessible interaction. |
-| **Code** | Small functions, readable structure, predictable state and maintainable decisions. |
-| **Data** | Ask the right question before analyzing, cleaning or visualizing. |
-| **Delivery** | Protect the core experience, test the important paths and ship responsibly. |
-| **Learning** | Finish, reflect, document and carry the lesson into the next project. |
+| **Visual rhythm** | Clear hierarchy, responsive layouts, accessible interaction, and motion with a reason. |
+| **Readable systems** | Small functions, understandable structure, and predictable state. |
+| **Useful analysis** | Start with the question, then clean, inspect, and explain the data. |
+| **Careful delivery** | Keep the important paths dependable and the documentation helpful. |
+| **Practice** | Finish a build, notice what changed, and let that knowledge improve the next one. |
 
-<img src="./developer-constellation.svg" alt="Animated constellation from idea through ship and learning" width="100%" />
+<img src="./developer-constellation.svg" alt="A constellation connecting curiosity, making, release, and learning" width="100%" />
 
-## 📡 LIVE SIGNAL
+### Current signal
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=manishrajdoot&show_icons=true&hide_border=true&title_color=ffc878&icon_color=ff7849&text_color=c4d2df&bg_color=0d1117" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manishrajdoot&layout=compact&hide_border=true&title_color=ffc878&text_color=c4d2df&bg_color=0d1117" alt="Most used languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=manishrajdoot&show_icons=true&hide_border=true&title_color=ffc878&icon_color=ff7849&text_color=c4d2df&bg_color=0d1117" alt="GitHub activity and contribution statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manishrajdoot&layout=compact&hide_border=true&title_color=ffc878&text_color=c4d2df&bg_color=0d1117" alt="Languages represented across public repositories" />
 
 </div>
 
-<img src="./ui-09-story-arc.svg" alt="A visual map of the developer story arc" width="100%" />
+<img src="./ui-09-story-arc.svg" alt="An animated arc tracing the evolution of a developer story" width="100%" />
 
 ---
 
-<sub>✦ ACT V · THE NEXT SCENE IS YOURS</sub>\n\n## 🌅 CHAPTER V — THE WORLD AHEAD
+<div align="center">
 
-> *The screen fades to sunrise. The voyage does not.*
+### 05 / THE HORIZON
 
-The next chapter includes deeper full-stack builds, stronger testing habits, better system design and more thoughtful motion. It also includes listening more carefully to users, explaining work clearly and building alongside people who care about craft.
+*The next scene is unwritten, which is the interesting part.*
 
-**Current quests**
+</div>
 
-- Build richer, more reliable web applications
-- Improve architecture, testing and documentation
-- Explore data-informed product decisions
-- Create interfaces that feel fast, clear and human
-- Collaborate on useful ideas with curious people
+## 🌅 What I’m reaching toward
 
-### Open call for collaboration
+The next stretch of the voyage is about deeper full-stack work, stronger system design, more dependable testing, and motion that serves the experience. I’m also working toward clearer explanations, better listening, and thoughtful collaboration.
 
-Have an idea that needs curiosity, patience and momentum? The channel is open.
+**On the slate**
+
+- Create richer web applications with dependable foundations.
+- Strengthen architecture, testing habits, and project documentation.
+- Use data to ask better product questions.
+- Make interfaces feel quick, legible, and welcoming.
+- Build useful ideas with people who care about the details.
+
+### The channel is open
+
+Have a thoughtful idea or a problem worth untangling? [Find me on GitHub](https://github.com/manishrajdoot).
 
 <div align="center">
 
 [![Open the GitHub channel](https://img.shields.io/badge/OPEN-THE%20CHANNEL-c98659?style=for-the-badge&labelColor=090d16&logo=github&logoColor=fff)](https://github.com/manishrajdoot)
 
-**BIG DREAMS · GOOD CREW · KEEP SAILING**
+**STAY CURIOUS · MAKE WITH CARE · KEEP MOVING**
 
 </div>
 
-<img src="./cinema-finale.svg" alt="Cinematic sunrise finale: the captain sails toward the next idea" width="100%" />\n\n<img src="./grand-line-hero.svg" alt="Animated Grand Line voyage under a cinematic night sky" width="100%" />
+<img src="./cinema-finale.svg" alt="A warm cinematic finale as a small ship heads toward sunrise" width="100%" />
+
+<img src="./grand-line-hero.svg" alt="An animated night voyage toward the next creative horizon" width="100%" />
