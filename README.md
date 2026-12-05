@@ -2,6 +2,8 @@
 
 <img src="./cinema-directors-cut.svg" alt="Manish Rajdoot: cinematic developer odyssey — directed in motion" width="100%" />
 
+<img src="./cozy-coding-titlecard.svg" alt="A cozy, cinematic coding desk with a glowing editor and warm horizon" width="100%" />
+
 [![The crew](https://img.shields.io/github/followers/manishrajdoot?style=flat-square&label=THE%20CREW&color=173b57&labelColor=090d16)](https://github.com/manishrajdoot?tab=followers)
 [![Repositories](https://img.shields.io/badge/ENTER-THE%20FLEET-c98659?style=flat-square&labelColor=090d16)](https://github.com/manishrajdoot?tab=repositories)
 [![Profile views](https://komarev.com/ghpvc/?username=manishrajdoot&style=flat-square&color=ecc48d&label=VOYAGE%20VISITORS&labelColor=090d16)](https://github.com/manishrajdoot)
@@ -12,7 +14,7 @@
 
 ---
 
-## 🎞️ CHAPTER I — THE CREATIVE SPARK
+<sub>✦ ACT I · THE IDEA TAKES SHAPE</sub>\n\n## 🎞️ CHAPTER I — THE CREATIVE SPARK
 
 > *Somewhere between an empty editor and a restless idea, a new world begins.*
 
@@ -36,13 +38,13 @@ I am drawn to that moment — where logic becomes design, design becomes interac
 
 ---
 
-## 🌊 CHAPTER II — THE VOYAGE
+<sub>✦ ACT II · OUT BEYOND THE KNOWN MAP</sub>\n\n## 🌊 CHAPTER II — THE VOYAGE
 
 > *The map is not the treasure. The map is where the learning becomes visible.*
 
 Building is a journey through unfamiliar territory. Some islands reward exploration. Others force a reset. Every stop leaves behind a better instinct.
 
-<img src="./cinema-voyage.svg" alt="Animated map tracing the route between project islands" width="100%" />
+<img src="./cinema-voyage.svg" alt="Animated map tracing the route between project islands" width="100%" />\n\n<img src="./grand-line-3d.svg" alt="Layered animated 3D-inspired island, ocean and sailing ship" width="100%" />
 
 ### Captain's Runtime
 
@@ -62,7 +64,7 @@ DISCOVER  ──►  UNDERSTAND  ──►  DESIGN  ──►  BUILD  ──► 
 
 ---
 
-## 🏝️ CHAPTER III — THE FLEET
+<sub>✦ ACT III · WORLDS BUILT, LESSONS KEPT</sub>\n\n## 🏝️ CHAPTER III — THE FLEET
 
 > *Each island has a name, a purpose and a lesson carried back to the next voyage.*
 
@@ -104,7 +106,7 @@ DATA ANALYSIS   ── extraction, cleaning, metrics, SQL integration
 
 ---
 
-## 🛠️ CHAPTER IV — THE WORKBENCH
+<sub>✦ ACT IV · TOOLS, TASTE & TECHNIQUE</sub>\n\n## 🛠️ CHAPTER IV — THE WORKBENCH
 
 > *A creator's power is not in the tools alone. It is in knowing when to use the right one simply.*
 
@@ -139,7 +141,7 @@ DATA ANALYSIS   ── extraction, cleaning, metrics, SQL integration
 
 ---
 
-## 🌅 CHAPTER V — THE WORLD AHEAD
+<sub>✦ ACT V · THE NEXT SCENE IS YOURS</sub>\n\n## 🌅 CHAPTER V — THE WORLD AHEAD
 
 > *The screen fades to sunrise. The voyage does not.*
 
@@ -165,4 +167,4 @@ Have an idea that needs curiosity, patience and momentum? The channel is open.
 
 </div>
 
-<img src="./cinema-finale.svg" alt="Cinematic sunrise finale: the captain sails toward the next idea" width="100%" />
+<img src="./cinema-finale.svg" alt="Cinematic sunrise finale: the captain sails toward the next idea" width="100%" />\n\n<img src="./grand-line-hero.svg" alt="Animated Grand Line voyage under a cinematic night sky" width="100%" />
